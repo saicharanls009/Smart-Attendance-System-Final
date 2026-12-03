@@ -109,3 +109,6 @@ The included Render configuration is a starter deployment setup. Review build lo
 - **No face detected:** use a well-lit, front-facing image with one visible face.
 - **Camera unavailable:** allow camera permission and use localhost or HTTPS rather than an insecure remote HTTP URL.
 - **Unknown faces:** capture more varied samples and retrain the model. A lower LBPH distance threshold is stricter.
+
+
+- You can directly Access Website Available at primary URL https://smart-attendance-system-final.onrender.com
